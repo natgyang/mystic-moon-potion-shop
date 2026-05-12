@@ -1,0 +1,218 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0d0a14;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, serif;
+  color: #f5ead4;
+  padding: 2rem 1rem;
+}
+
+main {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.moon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 0.5rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-6px); }
+}
+
+h1 {
+  font-size: 26px;
+  font-weight: 500;
+  color: #e8c97a;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #9a85b0;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.shop-card, .summary-card, .receipt-card {
+  background: #1a1228;
+  border: 1px solid #3a2a5a;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.section-title {
+  font-size: 12px;
+  color: #9a85b0;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.potion-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #2a1e40;
+  cursor: pointer;
+  gap: 12px;
+}
+
+.potion-item:last-child {
+  border-bottom: none;
+}
+
+.potion-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+}
+
+.potion-name {
+  font-size: 14px;
+  color: #f5ead4;
+}
+
+.potion-desc {
+  font-size: 11px;
+  color: #7a6a8a;
+  font-style: italic;
+}
+
+.potion-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.potion-price {
+  font-size: 14px;
+  color: #e8c97a;
+  font-family: monospace;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #e8c97a;
+  cursor: pointer;
+}
+
+.tax-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 7px 0;
+  font-size: 13px;
+  color: #9a85b0;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #e8c97a;
+  border-top: 1px solid #3a2a5a;
+  margin-top: 4px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #e8c97a;
+  color: #0d0a14;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: Georgia, serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+button:not(:disabled):hover {
+  opacity: 0.85;
+}
+
+.receipt-header {
+  text-align: center;
+  font-size: 14px;
+  color: #e8c97a;
+  margin-bottom: 1rem;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #2a1e40;
+  margin: 0.75rem 0;
+}
+
+.receipt-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 13px;
+}
+
+.receipt-item-desc {
+  font-size: 11px;
+  color: #7a6a8a;
+  font-style: italic;
+  padding-bottom: 6px;
+}
+
+.thank-you {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 13px;
+  color: #9a85b0;
+  font-style: italic;
+}
+
+.hidden {
+  display: none;
+}
+
+.lua-badge-wrap {
+  text-align: center;
+}
+
+.lua-badge {
+  display: inline-block;
+  background: #1a1228;
+  border: 1px solid #3a2a5a;
+  border-radius: 99px;
+  padding: 4px 14px;
+  font-size: 12px;
+  color: #9a85b0;
+  font-family: monospace;
+}

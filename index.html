@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mystic Moon Potion Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <span class="moon">🌙</span>
+      <h1>Mystic Moon Potion Shop</h1>
+      <p class="subtitle">Select your potions below</p>
+    </header>
+
+    <div class="shop-card">
+      <div class="section-title">Available Potions</div>
+
+      <label class="potion-item">
+        <div class="potion-info">
+          <span class="potion-name">Debug Potion</span>
+          <span class="potion-desc">An expulsion type potion, great for evicting bugs.</span>
+        </div>
+        <div class="potion-right">
+          <span class="potion-price">404 g</span>
+          <input type="checkbox" value="404" data-name="Debug Potion" data-desc="An expulsion type potion, great for evicting bugs.">
+        </div>
+      </label>
+
+      <label class="potion-item">
+        <div class="potion-info">
+          <span class="potion-name">Loop Potion</span>
+          <span class="potion-desc">A repetition type potion, effective for menial tasks.</span>
+        </div>
+        <div class="potion-right">
+          <span class="potion-price">222 g</span>
+          <input type="checkbox" value="222" data-name="Loop Potion" data-desc="A repetition type potion, effective for menial tasks.">
+        </div>
+      </label>
+
+      <label class="potion-item">
+        <div class="potion-info">
+          <span class="potion-name">Byte Potion</span>
+          <span class="potion-desc">A healing potion. Used to salve bites.</span>
+        </div>
+        <div class="potion-right">
+          <span class="potion-price">101 g</span>
+          <input type="checkbox" value="101" data-name="Byte Potion" data-desc="A healing potion. Used to salve bites.">
+        </div>
+      </label>
+    </div>
+
+    <div class="summary-card">
+      <div class="tax-row">
+        <span>Subtotal</span>
+        <span id="subtotal">0 g</span>
+      </div>
+      <div class="tax-row">
+        <span>Tax (7%)</span>
+        <span id="tax">0 g</span>
+      </div>
+      <div class="total-row">
+        <span>Total</span>
+        <span id="total">0 g</span>
+      </div>
+    </div>
+
+    <button id="checkout-btn" disabled>Finalizar Compra</button>
+
+    <div id="receipt" class="receipt-card hidden">
+      <div class="receipt-header">✨ Customer Receipt ✨</div>
+      <hr class="divider">
+      <div id="receipt-items"></div>
+      <hr class="divider">
+      <div class="tax-row"><span>Subtotal</span><span id="r-subtotal"></span></div>
+      <div class="tax-row"><span>Tax (7%)</span><span id="r-tax"></span></div>
+      <div class="total-row"><span>Total</span><span id="r-total"></span></div>
+      <p class="thank-you">Thank you, traveler. 🌙</p>
+    </div>
+
+    <div class="lua-badge-wrap">
+      <span class="lua-badge">potion_shop.lua</span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
